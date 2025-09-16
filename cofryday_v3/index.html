@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoFryday — Creative Studio</title>
+  <meta name="description" content="CoFryday — Awwwards-inspired portfolio with Home, About, Work, Contact, and Source sections." />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CoFryday</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#source">Source</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="hero">
+    <h1>Design. Code. Experience.</h1>
+    <p>We craft interactive stories and delightful digital products.</p>
+    <a href="#work" class="btn">Explore Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <h2>About</h2>
+    <p>
+      CoFryday is a small creative studio focused on modern web experiences.
+      We mix minimal aesthetics with subtle motion to create clean, fast,
+      accessible sites. This site is a lightweight, Awwwards‑inspired template
+      you can deploy on GitHub Pages.
+    </p>
+    <div class="stats">
+      <div class="stat">
+        <span class="num">10+</span>
+        <span class="label">Projects</span>
+      </div>
+      <div class="stat">
+        <span class="num">3</span>
+        <span class="label">Makers</span>
+      </div>
+      <div class="stat">
+        <span class="num">100%</span>
+        <span class="label">Open Web</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work" class="container">
+    <h2>Work</h2>
+    <div class="grid work-grid">
+      <a class="card work-card" href="#" aria-label="Project One">
+        <div class="thumb gradient-1"></div>
+        <div class="card-body">
+          <h3>Project One</h3>
+          <p>Interactive landing with scroll‑based motion.</p>
+        </div>
+      </a>
+      <a class="card work-card" href="#" aria-label="Project Two">
+        <div class="thumb gradient-2"></div>
+        <div class="card-body">
+          <h3>Project Two</h3>
+          <p>Minimal ecommerce concept with micro‑interactions.</p>
+        </div>
+      </a>
+      <a class="card work-card" href="#" aria-label="Project Three">
+        <div class="thumb gradient-3"></div>
+        <div class="card-body">
+          <h3>Project Three</h3>
+          <p>Portfolio grid with lazy reveal and smooth scroll.</p>
+        </div>
+      </a>
+      <a class="card work-card" href="#" aria-label="Project Four">
+        <div class="thumb gradient-4"></div>
+        <div class="card-body">
+          <h3>Project Four</h3>
+          <p>Editorial blog layout — dark mode first.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container">
+    <h2>Contact</h2>
+    <p>Drop us a line — the form below opens your mail client.</p>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Source -->
+  <section id="source" class="container">
+    <h2>Source</h2>
+    <p>Everything here is static and GitHub‑Pages ready. Replace the repo link below with yours.</p>
+
+    <div class="code-card">
+      <div class="code-actions">
+        <button class="copy-btn" data-copy="# git clone https://github.com/your-username/your-repo.git">Copy</button>
+      </div>
+<pre><code># Deploy on GitHub Pages
+git init
+git add .
+git commit -m "init: CoFryday site"
+git branch -M main
+git remote add origin https://github.com/your-username/your-repo.git
+git push -u origin main
+
+# Enable Pages: Settings → Pages → Branch: main / root
+</code></pre>
+      <a class="btn outline" href="#" aria-label="Repository Link">View Repository</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 CoFryday · Built with ❤️ · <a href="#home">Back to top</a></p>
+  </footer>
+</body>
+</html>
